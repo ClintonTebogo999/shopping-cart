@@ -1,0 +1,79 @@
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #1f2c3f;
+    font-family: Arial, sans-serif;
+}
+/* default: allow styling in CSS, hide by absence/presence of .visible */
+.auth .login,
+.auth .register {
+  display: none; /* keep hidden unless visible class applied */
+  transition: opacity 180ms ease, transform 180ms ease;
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+/* when visible, show and allow full CSS control */
+.auth .login.visible,
+.auth .register.visible {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* helper convenience classes you can use for styling */
+.auth .login.hidden,
+.auth .register.hidden {
+  display: none;
+  opacity: 0;
+}
+
+/* example styling (adjust as you like) */
+.auth {
+  height: 22rem;
+  width: 45rem;
+  background: #0b2336;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.238);
+}
+
+.auth h2 { 
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    color: rgb(36,139,153); 
+}
+.auth input {
+  width: 90%;
+  height: 2.5rem;
+  padding: .5rem;
+  margin: .35rem 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+.auth button {
+  background: rgb(36,139,153);
+  color: white;
+  border: none;
+  height: 3rem;
+  width: 6rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.auth .Show{
+    height: 3rem;
+    width: 6rem;
+    background: transparent;
+    border: 1px solid rgb(36,139,153);
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    margin-top: 1rem;
+    overflow: hidden;
+    bottom:100px;
+}
